@@ -1,6 +1,7 @@
 # RemplirPDF MCP server
 
 [![npm](https://img.shields.io/npm/v/remplirpdf-mcp)](https://www.npmjs.com/package/remplirpdf-mcp)
+[![benjammartin/remplirpdf-mcp MCP server](https://glama.ai/mcp/servers/benjammartin/remplirpdf-mcp/badges/score.svg)](https://glama.ai/mcp/servers/benjammartin/remplirpdf-mcp)
 
 Let your AI agent prepare **French rental documents**: furnished and unfurnished leases, inventories (état des lieux),
 rent receipts (quittances), rent notices, guarantor deeds, notices to quit and certificates. The agent picks the right
